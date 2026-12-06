@@ -1,0 +1,58 @@
+
+========== output/task3.3/dumps/pid.608.vad.0x4dc40000-0x4dc43fff.dmp ==========
+
+========== output/task3.3/dumps/pid.608.vad.0x6a230000-0x6a233fff.dmp ==========
+
+========== output/task3.3/dumps/pid.608.vad.0x73f40000-0x73f43fff.dmp ==========
+
+========== output/task3.3/dumps/pid.608.vad.0xf9e0000-0xf9e3fff.dmp ==========
+
+========== output/task3.3/dumps/pid.608.vad.0x4ee0000-0x4ee3fff.dmp ==========
+
+========== output/task3.3/dumps/pid.1640.vad.0x3d0000-0x3f0fff.dmp ==========
+LdrLoadDll
+HTTP/1.0
+HTTP/1.1
+HttpEndRequestW
+HttpOpenRequestW
+HttpQueryInfoA
+HttpSendRequestExW
+NTDLL.DLL
+WS2_32.dll
+SHLWAPI.dll
+CreateMutexW
+ReleaseMutex
+KERNEL32.dll
+ADVAPI32.dll
+SHELL32.dll
+
+========== output/task3.3/dumps/pid.608.vad.0x4c540000-0x4c543fff.dmp ==========
+
+========== output/task3.3/dumps/pid.608.vad.0x5de10000-0x5de13fff.dmp ==========
+
+========== output/task3.3/dumps/pid.1484.vad.0x1460000-0x1480fff.dmp ==========
+LdrLoadDll
+HTTP/1.0
+HTTP/1.1
+HttpEndRequestW
+HttpOpenRequestW
+HttpQueryInfoA
+HttpSendRequestExW
+NTDLL.DLL
+WS2_32.dll
+SHLWAPI.dll
+CreateMutexW
+ReleaseMutex
+KERNEL32.dll
+ADVAPI32.dll
+SHELL32.dll
+
+========== output/task3.3/dumps/pid.584.vad.0x7f6f0000-0x7f7effff.dmp ==========
+
+========== output/task3.3/dumps/pid.608.vad.0x580000-0x59ffff.dmp ==========
+
+========== output/task3.3/dumps/pid.608.vad.0x7f6f0000-0x7f7effff.dmp ==========
+
+========== output/task3.3/dumps/pid.608.vad.0x13410000-0x13413fff.dmp ==========
+
+========== output/task3.3/dumps/pid.608.vad.0x554c0000-0x554c3fff.dmp ==========

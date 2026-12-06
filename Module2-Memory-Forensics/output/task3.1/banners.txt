@@ -1,0 +1,6 @@
+Volatility 3 Framework 2.28.2
+
+Offset	Banner
+
+0x7d19cb80	ntoskrnl.pdb|092C12000A054D85A075ECB60869E848|1
+0x7e87aaa8	ntkrnlmp.pdb|B65A1E5D9D57D828E82F8C75F19E9857|1

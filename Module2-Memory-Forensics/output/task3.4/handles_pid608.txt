@@ -1,0 +1,523 @@
+Volatility 3 Framework 2.28.2
+
+PID	Process	Offset	HandleValue	Type	GrantedAccess	Name
+
+608	winlogon.exe	0xe10096e0	0x4	KeyedEvent	0xf0003	CritSecOutOfMemoryEvent
+608	winlogon.exe	0xe159c978	0x8	Directory	0x3	KnownDlls
+608	winlogon.exe	0x82269588	0xc	Event	0x1f0003	-
+608	winlogon.exe	0x82339348	0x10	Semaphore	0x100003	-
+608	winlogon.exe	0xe14916d0	0x14	Directory	0xf000f	Windows
+608	winlogon.exe	0xe1574ae8	0x18	Port	0x21f0001	-
+608	winlogon.exe	0x81eb4998	0x1c	Semaphore	0x100003	-
+608	winlogon.exe	0xe1570318	0x20	Key	0x20f003f	MACHINE
+608	winlogon.exe	0x822272a8	0x24	Event	0x21f0003	-
+608	winlogon.exe	0xe16ce308	0x28	Directory	0x2000f	BaseNamedObjects
+608	winlogon.exe	0x8226a0d8	0x2c	Event	0x1f0003	crypt32LogoffEvent
+608	winlogon.exe	0x820cc300	0x30	Event	0x1f0003	userenv:  User Profile setup event
+608	winlogon.exe	0x82225e88	0x34	Mutant	0x1f0001	userenv: machine policy mutex
+608	winlogon.exe	0x8226e6d8	0x38	Mutant	0x1f0001	userenv: Machine Registry policy mutex
+608	winlogon.exe	0x821481d8	0x3c	Event	0x1f0003	userenv: Machine Group Policy has been applied
+608	winlogon.exe	0x82215ff0	0x40	Event	0x1f0003	userenv: Machine Group Policy ForcedRefresh Needs Foreground Processing
+608	winlogon.exe	0x82066a80	0x44	Event	0x1f0003	userenv: Machine Group Policy Processing is done
+608	winlogon.exe	0x8207b1d0	0x48	Event	0x1f0003	userenv: Machine Policy Foreground Done Event
+608	winlogon.exe	0x81e80290	0x4c	Mutant	0x1f0001	userenv: user policy mutex
+608	winlogon.exe	0x81e1e748	0x50	Mutant	0x1f0001	userenv: User Registry policy mutex
+608	winlogon.exe	0x823a71a8	0x54	Event	0x1f0003	userenv: User Group Policy has been applied
+608	winlogon.exe	0x82323430	0x58	Event	0x1f0003	userenv: User Group Policy ForcedRefresh Needs Foreground Processing
+608	winlogon.exe	0x822355e0	0x5c	Event	0x1f0003	userenv: User Group Policy Processing is done
+608	winlogon.exe	0x822aa328	0x60	Event	0x1f0003	userenv: User Policy Foreground Done Event
+608	winlogon.exe	0x82258b88	0x64	Event	0x1f0003	-
+608	winlogon.exe	0x81e72128	0x68	Mutant	0x1f0001	-
+608	winlogon.exe	0x821cca30	0x6c	Event	0x1f0003	-
+608	winlogon.exe	0x8212b370	0x70	Mutant	0x1f0001	-
+608	winlogon.exe	0x8219f1d8	0x74	Event	0x1f0003	-
+608	winlogon.exe	0x821ff6f0	0x78	Mutant	0x1f0001	-
+608	winlogon.exe	0x82079370	0x7c	Mutant	0x1f0001	-
+608	winlogon.exe	0x82062138	0x80	Event	0x1f0003	-
+608	winlogon.exe	0x8219a128	0x84	Mutant	0x1f0001	-
+608	winlogon.exe	0x82303ab0	0x88	Event	0x1f0003	-
+608	winlogon.exe	0x81eb2b28	0x8c	Event	0x1f0003	-
+608	winlogon.exe	0xe1711158	0x90	Key	0x20f003f	MACHINE\SOFTWARE\CLASSES
+608	winlogon.exe	0x821261e0	0x94	Event	0x1f0003	WinlogonTSSynchronizeEvent
+608	winlogon.exe	0x8232a438	0x98	File	0x12019f	\Device\NamedPipe\TerminalServer\AutoReconnect
+608	winlogon.exe	0x820661e0	0x9c	Event	0x1f0003	TS-WPAAE
+608	winlogon.exe	0x822a9638	0xa0	Event	0x1f0003	-
+608	winlogon.exe	0x82297800	0xa4	Event	0x1f0003	-
+608	winlogon.exe	0x8205a2a0	0xa8	WindowStation	0xf037f	WinSta0
+608	winlogon.exe	0x822f2208	0xac	Desktop	0xf01ff	Winlogon
+608	winlogon.exe	0x8205a2a0	0xb0	WindowStation	0xf037f	WinSta0
+608	winlogon.exe	0x821f5168	0xb4	Desktop	0xf01ff	Disconnect
+608	winlogon.exe	0x822f8168	0xb8	Desktop	0xf01ff	Default
+608	winlogon.exe	0x81e7a1d8	0xbc	Mutant	0x1f0001	SingleSesMutex
+608	winlogon.exe	0x820651e8	0xc0	Event	0x1f0003	ReconEvent
+608	winlogon.exe	0x82120558	0xc4	Thread	0x1f03ff	Tid 612 Pid 608
+608	winlogon.exe	0x82314a48	0xc8	Mutant	0x1f0001	winlogon: Logon UserProfileMapping Mutex
+608	winlogon.exe	0x8213d0e0	0xcc	Semaphore	0x1f0003	shell.{A48F1A32-A340-11D1-BC6B-00A0C90312E1}
+608	winlogon.exe	0x8211c180	0xd0	File	0x100020	\Device\HarddiskVolume1\WINDOWS\WinSxS\x86_Microsoft.Windows.Common-Controls_6595b64144ccf1df_6.0.2600.5512_x-ww_35d4ce83
+608	winlogon.exe	0xe17f4668	0xd4	Key	0x20f003f	USER\.DEFAULT
+608	winlogon.exe	0x81e1d800	0xd8	Event	0x1f0003	-
+608	winlogon.exe	0xe171ecc8	0xdc	Key	0xf003f	MACHINE\SYSTEM\CONTROLSET001\SERVICES\WINSOCK2\PARAMETERS\PROTOCOL_CATALOG9
+608	winlogon.exe	0xe174bc20	0xe0	Key	0xf003f	MACHINE\SYSTEM\CONTROLSET001\SERVICES\WINSOCK2\PARAMETERS\NAMESPACE_CATALOG5
+608	winlogon.exe	0x822ee0f0	0xe4	Event	0x1f0003	NetworkProviderLoad
+608	winlogon.exe	0x81e1ca90	0xe8	Event	0x1f0003	-
+608	winlogon.exe	0xe1759c08	0xec	Key	0x20019	MACHINE\SOFTWARE\MICROSOFT\WINDOWS NT\CURRENTVERSION\WINLOGON\NOTIFY\CRYPT32CHAIN
+608	winlogon.exe	0x82314eb8	0xf0	File	0x100001	\Device\KsecDD
+608	winlogon.exe	0xe1545d10	0xf4	Key	0x20019	MACHINE\SOFTWARE\MICROSOFT\WINDOWS NT\CURRENTVERSION\WINLOGON\NOTIFY\CRYPTNET
+608	winlogon.exe	0x8221fc68	0xf8	Semaphore	0x1f0003	-
+608	winlogon.exe	0x8221fc38	0xfc	Event	0x1f0003	-
+608	winlogon.exe	0xe157d948	0x104	Key	0x20019	MACHINE\SOFTWARE\MICROSOFT\WINDOWS NT\CURRENTVERSION\DRIVERS32
+608	winlogon.exe	0xe174dce8	0x108	Key	0x20019	MACHINE\SOFTWARE\MICROSOFT\WINDOWS NT\CURRENTVERSION\WINLOGON\NOTIFY\SCLGNTFY
+608	winlogon.exe	0x8221fd78	0x10c	Event	0x1f0003	SENS Started Event
+608	winlogon.exe	0xe170fb00	0x110	Token	0xe	-
+608	winlogon.exe	0x821cd920	0x114	Mutant	0x1f0001	-
+608	winlogon.exe	0xe1765678	0x118	Port	0x1f0001	sclogonrpc
+608	winlogon.exe	0xe1757c78	0x11c	Key	0x20019	MACHINE\SYSTEM\CONTROLSET001\CONTROL\LSA
+608	winlogon.exe	0x81de3de0	0x120	Event	0x100003	-
+608	winlogon.exe	0x8229deb8	0x124	Event	0x1f0003	-
+608	winlogon.exe	0x82061570	0x128	Event	0x1f0003	-
+608	winlogon.exe	0x821d42c8	0x12c	Event	0x1f0003	-
+608	winlogon.exe	0x821d4298	0x130	Event	0x1f0003	-
+608	winlogon.exe	0x82120558	0x134	Thread	0x1f03ff	Tid 612 Pid 608
+608	winlogon.exe	0xe15baa30	0x138	Port	0x1f0001	IUserProfile
+608	winlogon.exe	0x822ef1f0	0x13c	Event	0x1f0003	-
+608	winlogon.exe	0x82244b30	0x140	Thread	0x1f03ff	Tid 632 Pid 608
+608	winlogon.exe	0x822ef1c0	0x144	Event	0x1f0003	-
+608	winlogon.exe	0x822448b8	0x148	Thread	0x1f03ff	Tid 636 Pid 608
+608	winlogon.exe	0x821ea0e0	0x14c	Mutant	0x1f0001	ShimCacheMutex
+608	winlogon.exe	0xe1550c18	0x150	Section	0xf0007	ShimSharedMemory
+608	winlogon.exe	0x82323ec8	0x154	Timer	0x1f0003	-
+608	winlogon.exe	0x81ea6f50	0x158	Event	0x21f0003	-
+608	winlogon.exe	0x82244640	0x15c	Thread	0x1f03ff	Tid 640 Pid 608
+608	winlogon.exe	0x8214b6c8	0x160	File	0x100020	\Device\HarddiskVolume1\WINDOWS\WinSxS\x86_Microsoft.Windows.Common-Controls_6595b64144ccf1df_6.0.2600.5512_x-ww_35d4ce83
+608	winlogon.exe	0x822f0650	0x164	IoCompletion	0x1f0003	-
+608	winlogon.exe	0x81ea4eb0	0x168	IoCompletion	0x1f0003	-
+608	winlogon.exe	0x81e85988	0x16c	IoCompletion	0x1f0003	-
+608	winlogon.exe	0x81ea4eb0	0x170	IoCompletion	0x1f0003	-
+608	winlogon.exe	0x821adcd8	0x174	File	0x12019f	\Device\NamedPipe\InitShutdown
+608	winlogon.exe	0x8214bf90	0x178	File	0x12019f	\Device\NamedPipe\InitShutdown
+608	winlogon.exe	0x82234c78	0x17c	Event	0x1f0003	-
+608	winlogon.exe	0x81e2ada8	0x180	Thread	0x1f03ff	Tid 648 Pid 608
+608	winlogon.exe	0x823196e0	0x184	Semaphore	0x100003	-
+608	winlogon.exe	0x81e2a638	0x188	Thread	0x1f03ff	Tid 660 Pid 608
+608	winlogon.exe	0x820792a8	0x18c	Timer	0x1f0003	-
+608	winlogon.exe	0x81e2ab28	0x190	Process	0x1f0fff	services.exe Pid 652
+608	winlogon.exe	0x81ffa290	0x194	Event	0x1f0003	-
+608	winlogon.exe	0xe17dd438	0x198	Port	0x1f0001	-
+608	winlogon.exe	0x81e2a3b8	0x19c	Process	0x1f0fff	lsass.exe Pid 664
+608	winlogon.exe	0xe16d84e8	0x1a0	Key	0x2001f	MACHINE\SOFTWARE\MICROSOFT\WINDOWS NT\CURRENTVERSION\WINLOGON
+608	winlogon.exe	0xe17c6fb8	0x1a4	Key	0x2001f	MACHINE\SOFTWARE\MICROSOFT\WINDOWS NT\CURRENTVERSION\WINLOGON
+608	winlogon.exe	0xe17657f0	0x1a8	Port	0x1f0001	-
+608	winlogon.exe	0x82292ef8	0x1ac	Event	0x1f0003	-
+608	winlogon.exe	0x821e9238	0x1b4	Event	0x1f0003	-
+608	winlogon.exe	0x82138e20	0x1b8	Event	0x1f0003	-
+608	winlogon.exe	0x81eac860	0x1bc	Thread	0x1f03ff	Tid 896 Pid 608
+608	winlogon.exe	0x822d1358	0x1c8	Event	0x1f0003	-
+608	winlogon.exe	0x82067c58	0x1cc	Event	0x1f0003	Microsoft Smart Card Resource Manager Started
+608	winlogon.exe	0xe16f3948	0x1d8	Key	0x1	MACHINE\SOFTWARE\MICROSOFT\WINDOWS NT\CURRENTVERSION\WINLOGON\CREDENTIALS
+608	winlogon.exe	0x821f3ea8	0x1dc	Event	0x1f0003	msgina: ReturnToWelcome
+608	winlogon.exe	0x8211c148	0x1e0	Event	0x1f0003	-
+608	winlogon.exe	0x82126ee8	0x1e4	Event	0x1f0003	msgina: ShutdownEvent
+608	winlogon.exe	0x820634c0	0x1e8	Mutant	0x1f0001	msgina: InteractiveLogonMutex
+608	winlogon.exe	0x82062d18	0x1ec	Mutant	0x1f0001	msgina: InteractiveLogonRequestMutex
+608	winlogon.exe	0x81e775d0	0x1f0	Event	0x1f0003	-
+608	winlogon.exe	0x81ec6968	0x1f4	Event	0x1f0003	WFP_IDLE_TRIGGER
+608	winlogon.exe	0x81e775a0	0x1f8	Event	0x1f0003	-
+608	winlogon.exe	0x81e77570	0x1fc	Event	0x1f0003	-
+608	winlogon.exe	0x81e209d0	0x200	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32
+608	winlogon.exe	0x81e20df8	0x204	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\dllcache
+608	winlogon.exe	0x81e20938	0x208	File	0x160001	\Device\HarddiskVolume1\WINDOWS\AppPatch
+608	winlogon.exe	0x821235a8	0x20c	File	0x160001	\Device\HarddiskVolume1\Program Files\Common Files\Microsoft Shared\web server extensions\40\isapi\_vti_adm
+608	winlogon.exe	0x820c32c0	0x210	File	0x160001	\Device\HarddiskVolume1\Program Files\Common Files\Microsoft Shared\web server extensions\40\_vti_bin\_vti_adm
+608	winlogon.exe	0x82123510	0x214	File	0x160001	\Device\HarddiskVolume1\WINDOWS\Help
+608	winlogon.exe	0x82122d00	0x218	File	0x160001	\Device\HarddiskVolume1\Program Files\Common Files\Microsoft Shared\web server extensions\40\isapi\_vti_aut
+608	winlogon.exe	0x822974b0	0x21c	File	0x160001	\Device\HarddiskVolume1\Program Files\Common Files\Microsoft Shared\web server extensions\40\_vti_bin\_vti_aut
+608	winlogon.exe	0x82297418	0x220	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\inetsrv
+608	winlogon.exe	0x822f2f50	0x224	File	0x160001	\Device\HarddiskVolume1\Program Files\Common Files\Microsoft Shared\web server extensions\40\bin
+608	winlogon.exe	0x81e25740	0x228	File	0x160001	\Device\HarddiskVolume1\WINDOWS\Fonts
+608	winlogon.exe	0x81e256a8	0x22c	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\drivers
+608	winlogon.exe	0x822fa740	0x230	File	0x160001	\Device\HarddiskVolume1\Program Files\Common Files\Microsoft Shared\web server extensions\40\servsupp
+608	winlogon.exe	0x8211c9d0	0x234	File	0x160001	\Device\HarddiskVolume1\Program Files\Common Files\Microsoft Shared\web server extensions\40\bots\vinavbar
+608	winlogon.exe	0x8211edf8	0x238	File	0x160001	\Device\HarddiskVolume1\Program Files\microsoft frontpage\version3.0\bin
+608	winlogon.exe	0x8211e5a8	0x23c	File	0x160001	\Device\HarddiskVolume1\Program Files\Common Files\Microsoft Shared\web server extensions\40\_vti_bin
+608	winlogon.exe	0x8211e510	0x240	File	0x160001	\Device\HarddiskVolume1\Program Files\Common Files\Microsoft Shared\web server extensions\40\bin\1033
+608	winlogon.exe	0x822f3848	0x244	File	0x160001	\Device\HarddiskVolume1\Program Files\Common Files\Microsoft Shared\web server extensions\40\isapi
+608	winlogon.exe	0x81e7b4b0	0x248	File	0x160001	\Device\HarddiskVolume1\WINDOWS
+608	winlogon.exe	0x81e7b418	0x24c	File	0x160001	\Device\HarddiskVolume1\Program Files\Common Files\Microsoft Shared\DAO
+608	winlogon.exe	0x81e27f00	0x250	File	0x160001	\Device\HarddiskVolume1\Program Files\Windows Media Player
+608	winlogon.exe	0x821a0c70	0x254	File	0x160001	\Device\HarddiskVolume1\Program Files\Common Files\System\msadc
+608	winlogon.exe	0x8229df68	0x258	File	0x160001	\Device\HarddiskVolume1\Program Files\Common Files\System\ado
+608	winlogon.exe	0x822f2b68	0x25c	File	0x160001	\Device\HarddiskVolume1\Program Files\Common Files\System\Ole DB
+608	winlogon.exe	0x82061648	0x260	File	0x160001	\Device\HarddiskVolume1\WINDOWS\inf
+608	winlogon.exe	0x8211f4b0	0x264	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system
+608	winlogon.exe	0x8229e740	0x268	File	0x160001	\Device\HarddiskVolume1\WINDOWS\msagent
+608	winlogon.exe	0x820635a8	0x26c	File	0x160001	\Device\HarddiskVolume1\WINDOWS\msagent\intl
+608	winlogon.exe	0x822f5da8	0x270	File	0x160001	\Device\HarddiskVolume1\Program Files\MSN Gaming Zone\Windows
+608	winlogon.exe	0x822f5940	0x274	File	0x160001	\Device\HarddiskVolume1\WINDOWS\pchealth\helpctr\binaries
+608	winlogon.exe	0x822f55a8	0x278	File	0x160001	\Device\HarddiskVolume1\Program Files\NetMeeting
+608	winlogon.exe	0x822f54e8	0x27c	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\drivers\disdn
+608	winlogon.exe	0x82063d90	0x280	File	0x160001	\Device\HarddiskVolume1\WINDOWS\ime\CHTIME\Applets
+608	winlogon.exe	0x821f5d10	0x284	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\wbem
+608	winlogon.exe	0x81e27740	0x288	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\IME\CINTLGNT
+608	winlogon.exe	0x82129f90	0x28c	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\Com
+608	winlogon.exe	0x82129b68	0x290	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\Setup
+608	winlogon.exe	0x82129aa8	0x294	File	0x160001	\Device\HarddiskVolume1\WINDOWS\ime\imjp8_1
+608	winlogon.exe	0x821296d8	0x298	File	0x160001	\Device\HarddiskVolume1\Program Files\Common Files\Microsoft Shared\Triedit
+608	winlogon.exe	0x821a2df8	0x29c	File	0x160001	\Device\HarddiskVolume1\Program Files\Windows NT
+608	winlogon.exe	0x821a2d60	0x2a0	File	0x160001	\Device\HarddiskVolume1\Program Files\Common Files\System
+608	winlogon.exe	0x820629d0	0x2a4	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\1033
+608	winlogon.exe	0x820628e8	0x2a8	File	0x160001	\Device\HarddiskVolume1\Program Files\Common Files\Microsoft Shared\web server extensions\40\admcgi\scripts
+608	winlogon.exe	0x821eed00	0x2ac	File	0x160001	\Device\HarddiskVolume1\Program Files\Common Files\Microsoft Shared\web server extensions\40\admisapi\scripts
+608	winlogon.exe	0x821ee8d8	0x2b0	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\usmt
+608	winlogon.exe	0x821ee7f0	0x2b4	File	0x160001	\Device\HarddiskVolume1\WINDOWS\ime\imkr6_1\dicts
+608	winlogon.exe	0x82194740	0x2b8	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\mui\0009
+608	winlogon.exe	0x821ed8d8	0x2bc	File	0x160001	\Device\HarddiskVolume1\Program Files\Internet Explorer
+608	winlogon.exe	0x821ed7f0	0x2c0	File	0x160001	\Device\HarddiskVolume1\WINDOWS\ime\imjp8_1\applets
+608	winlogon.exe	0x81e22ad8	0x2c4	File	0x160001	\Device\HarddiskVolume1\WINDOWS\ime\imkr6_1\applets
+608	winlogon.exe	0x81e22718	0x2c8	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\xircom
+608	winlogon.exe	0x82068df8	0x2cc	File	0x160001	\Device\HarddiskVolume1\Program Files\Internet Explorer\Connection Wizard
+608	winlogon.exe	0x820685a8	0x2d0	File	0x160001	\Device\HarddiskVolume1\Program Files\Common Files\Microsoft Shared\MSInfo
+608	winlogon.exe	0x820684c0	0x2d4	File	0x160001	\Device\HarddiskVolume1\WINDOWS\ime\imkr6_1
+608	winlogon.exe	0x821f4d00	0x2d8	File	0x160001	\Device\HarddiskVolume1\WINDOWS\ime\shared
+608	winlogon.exe	0x821f48d8	0x2dc	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\IME\PINTLGNT
+608	winlogon.exe	0x821f4818	0x2e0	File	0x160001	\Device\HarddiskVolume1\Program Files\Common Files\SpeechEngines\Microsoft\Lexicon\1033
+608	winlogon.exe	0x81e7af00	0x2e4	File	0x160001	\Device\HarddiskVolume1\WINDOWS\Resources\Themes\Luna
+608	winlogon.exe	0x81e7a8d8	0x2e8	File	0x160001	\Device\HarddiskVolume1\Program Files\Movie Maker
+608	winlogon.exe	0x81e7a818	0x2ec	File	0x160001	\Device\HarddiskVolume1\WINDOWS\ime
+608	winlogon.exe	0x81e7a4b0	0x2f0	File	0x160001	\Device\HarddiskVolume1\WINDOWS\srchasst
+608	winlogon.exe	0x82219930	0x2f4	File	0x160001	\Device\HarddiskVolume1\Program Files\Outlook Express
+608	winlogon.exe	0x82219898	0x2f8	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\oobe
+608	winlogon.exe	0x82219600	0x2fc	File	0x160001	\Device\HarddiskVolume1\Program Files\Common Files\MSSoap\Binaries
+608	winlogon.exe	0x82064f90	0x300	File	0x160001	\Device\HarddiskVolume1\Program Files\Common Files\MSSoap\Binaries\Resources\1033
+608	winlogon.exe	0x82064b40	0x304	File	0x160001	\Device\HarddiskVolume1\WINDOWS\mui
+608	winlogon.exe	0x81e78df8	0x308	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\npp
+608	winlogon.exe	0x81e78d10	0x30c	File	0x160001	\Device\HarddiskVolume1\WINDOWS\ime\shared\res
+608	winlogon.exe	0x81e78940	0x310	File	0x160001	\Device\HarddiskVolume1\Program Files\Windows NT\Pinball
+608	winlogon.exe	0x8222b858	0x314	File	0x160001	\Device\HarddiskVolume1\WINDOWS\ime\chsime\applets
+608	winlogon.exe	0x822f6df8	0x318	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\Restore
+608	winlogon.exe	0x822f6d60	0x31c	File	0x160001	\Device\HarddiskVolume1\Program Files\Common Files\SpeechEngines\Microsoft\TTS\1033
+608	winlogon.exe	0x81e24c70	0x320	File	0x160001	\Device\HarddiskVolume1\Program Files\Common Files\Microsoft Shared\Speech
+608	winlogon.exe	0x81e248b0	0x324	File	0x160001	\Device\HarddiskVolume1\WINDOWS\Resources\Themes\Luna\Shell\NormalColor
+608	winlogon.exe	0x81e24818	0x328	File	0x160001	\Device\HarddiskVolume1\WINDOWS\Resources\Themes\Luna\Shell\Homestead
+608	winlogon.exe	0x81e75b00	0x32c	File	0x160001	\Device\HarddiskVolume1\WINDOWS\Resources\Themes\Luna\Shell\Metallic
+608	winlogon.exe	0x81e754b0	0x330	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\wbem\snmp
+608	winlogon.exe	0x81e21f90	0x334	File	0x160001	\Device\HarddiskVolume1\Program Files\Common Files\SpeechEngines\Microsoft
+608	winlogon.exe	0x81e21ef8	0x338	File	0x160001	\Device\HarddiskVolume1\Program Files\Common Files\Microsoft Shared\Speech\1033
+608	winlogon.exe	0x81e21b68	0x33c	File	0x160001	\Device\HarddiskVolume1\WINDOWS\PeerNet
+608	winlogon.exe	0x82299d00	0x340	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\spool\drivers\color
+608	winlogon.exe	0x82299888	0x344	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\IME\TINTLGNT
+608	winlogon.exe	0x822994b0	0x348	File	0x160001	\Device\HarddiskVolume1\WINDOWS\Help\Tours\mmTour
+608	winlogon.exe	0x81e74f90	0x34c	File	0x160001	\Device\HarddiskVolume1\WINDOWS\pchealth\UploadLB\Binaries
+608	winlogon.exe	0x8219adf8	0x350	File	0x160001	\Device\HarddiskVolume1\Program Files\Common Files\Microsoft Shared\VGX
+608	winlogon.exe	0x8219ad10	0x354	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\wbem\xml
+608	winlogon.exe	0x8219a940	0x358	File	0x160001	\Device\HarddiskVolume1\Program Files\Windows NT\Accessories
+608	winlogon.exe	0x8219a580	0x35c	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\mui\0401
+608	winlogon.exe	0x81eb2718	0x360	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\mui\0404
+608	winlogon.exe	0x81eb2630	0x364	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\mui\0405
+608	winlogon.exe	0x81e1af00	0x368	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\mui\0406
+608	winlogon.exe	0x81e1ab40	0x36c	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\mui\0407
+608	winlogon.exe	0x82199f90	0x370	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\mui\0408
+608	winlogon.exe	0x82199ea8	0x374	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\mui\040b
+608	winlogon.exe	0x82296c70	0x378	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\mui\040C
+608	winlogon.exe	0x822968b0	0x37c	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\mui\040D
+608	winlogon.exe	0x81e729d0	0x380	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\mui\040e
+608	winlogon.exe	0x81e728e8	0x384	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\mui\0410
+608	winlogon.exe	0x81e72518	0x388	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\mui\0411
+608	winlogon.exe	0x8205dd30	0x38c	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\mui\0412
+608	winlogon.exe	0x821e9f90	0x390	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\mui\0413
+608	winlogon.exe	0x821e9ea8	0x394	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\mui\0414
+608	winlogon.exe	0x821e9bd0	0x398	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\mui\0415
+608	winlogon.exe	0x821be860	0x39c	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\mui\0416
+608	winlogon.exe	0x81e1f028	0x3a0	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\mui\0419
+608	winlogon.exe	0x81e1f0e0	0x3a4	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\mui\041b
+608	winlogon.exe	0x81e800e0	0x3a8	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\mui\041D
+608	winlogon.exe	0x81ec1588	0x3ac	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\mui\041f
+608	winlogon.exe	0x82121028	0x3b0	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\mui\0424
+608	winlogon.exe	0x821210e8	0x3b4	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\mui\0804
+608	winlogon.exe	0x81e730e8	0x3b8	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\mui\0816
+608	winlogon.exe	0x8219c8f0	0x3bc	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\mui\0C0A
+608	winlogon.exe	0x821f0a10	0x3c0	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\mui\0402
+608	winlogon.exe	0x821f0928	0x3c4	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\mui\0418
+608	winlogon.exe	0x8226d3e8	0x3c8	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\mui\041a
+608	winlogon.exe	0x821ff8a8	0x3cc	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\mui\041e
+608	winlogon.exe	0x82236a68	0x3d0	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\mui\0425
+608	winlogon.exe	0x82236980	0x3d4	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\mui\0426
+608	winlogon.exe	0x821d1c88	0x3d8	File	0x160001	\Device\HarddiskVolume1\WINDOWS\system32\mui\0427
+608	winlogon.exe	0x8224d530	0x3dc	File	0x160001	\Device\HarddiskVolume1\Program Files\xerox\nwwia
+608	winlogon.exe	0x82338770	0x3e0	Event	0x1f0003	-
+608	winlogon.exe	0xe17f3700	0x3e4	Key	0x20019	MACHINE\SYSTEM\SETUP
+608	winlogon.exe	0x82338740	0x3e8	Event	0x1f0003	-
+608	winlogon.exe	0x823387a8	0x3ec	File	0x160001	\Device\HarddiskVolume1\WINDOWS\WinSxS
+608	winlogon.exe	0x81e349c0	0x3f0	Thread	0x1f03ff	Tid 876 Pid 608
+608	winlogon.exe	0x81e34990	0x3f4	Event	0x1f0003	-
+608	winlogon.exe	0x81e34960	0x3f8	Event	0x1f0003	-
+608	winlogon.exe	0x81e34930	0x3fc	Event	0x1f0003	-
+608	winlogon.exe	0x81e34900	0x400	Event	0x1f0003	-
+608	winlogon.exe	0x81e348d0	0x404	Event	0x1f0003	-
+608	winlogon.exe	0x81e348a0	0x408	Event	0x1f0003	-
+608	winlogon.exe	0x81e34870	0x40c	Event	0x1f0003	-
+608	winlogon.exe	0x82322608	0x410	Event	0x1f0003	-
+608	winlogon.exe	0x823225d8	0x414	Event	0x1f0003	-
+608	winlogon.exe	0x823225a8	0x418	Event	0x1f0003	-
+608	winlogon.exe	0x82322578	0x41c	Event	0x1f0003	-
+608	winlogon.exe	0x82322548	0x420	Event	0x1f0003	-
+608	winlogon.exe	0x82322518	0x424	Event	0x1f0003	-
+608	winlogon.exe	0x823224e8	0x428	Event	0x1f0003	-
+608	winlogon.exe	0x823224b8	0x42c	Event	0x1f0003	-
+608	winlogon.exe	0x82322488	0x430	Event	0x1f0003	-
+608	winlogon.exe	0x82222020	0x434	Event	0x1f0003	-
+608	winlogon.exe	0x822221b8	0x438	Event	0x1f0003	-
+608	winlogon.exe	0x82222188	0x43c	Event	0x1f0003	-
+608	winlogon.exe	0x82222158	0x440	Event	0x1f0003	-
+608	winlogon.exe	0x82222128	0x444	Event	0x1f0003	-
+608	winlogon.exe	0x822220f8	0x448	Event	0x1f0003	-
+608	winlogon.exe	0x822220c8	0x44c	Event	0x1f0003	-
+608	winlogon.exe	0x822941c0	0x450	Event	0x1f0003	-
+608	winlogon.exe	0x8221e1c0	0x454	Event	0x1f0003	-
+608	winlogon.exe	0x81e7d1c0	0x458	Event	0x1f0003	-
+608	winlogon.exe	0x8206a1c0	0x45c	Event	0x1f0003	-
+608	winlogon.exe	0x822fd1c0	0x460	Event	0x1f0003	-
+608	winlogon.exe	0x8221d1c0	0x464	Event	0x1f0003	-
+608	winlogon.exe	0x822fc1c0	0x468	Event	0x1f0003	-
+608	winlogon.exe	0x81e291c0	0x46c	Event	0x1f0003	-
+608	winlogon.exe	0x822578a8	0x470	Event	0x1f0003	-
+608	winlogon.exe	0x81e331c8	0x474	Event	0x1f0003	-
+608	winlogon.exe	0x821ed1c8	0x478	Event	0x1f0003	-
+608	winlogon.exe	0x81e7e1c8	0x47c	Event	0x1f0003	-
+608	winlogon.exe	0x82303d58	0x480	Event	0x1f0003	-
+608	winlogon.exe	0x823036f0	0x484	Event	0x1f0003	-
+608	winlogon.exe	0x82148e58	0x488	Event	0x1f0003	-
+608	winlogon.exe	0x82327e58	0x48c	Event	0x1f0003	-
+608	winlogon.exe	0x81ec1130	0x490	Event	0x1f0003	-
+608	winlogon.exe	0x82250698	0x494	Event	0x1f0003	-
+608	winlogon.exe	0x822441d8	0x498	Event	0x1f0003	-
+608	winlogon.exe	0x820d14c0	0x49c	Event	0x1f0003	-
+608	winlogon.exe	0x8205f1d8	0x4a0	Event	0x1f0003	-
+608	winlogon.exe	0x821f01e0	0x4a4	Event	0x1f0003	-
+608	winlogon.exe	0x81e701e0	0x4a8	Event	0x1f0003	-
+608	winlogon.exe	0x81e1e1e0	0x4ac	Event	0x1f0003	-
+608	winlogon.exe	0x8223e1e0	0x4b0	Event	0x1f0003	-
+608	winlogon.exe	0x81e711e0	0x4b4	Event	0x1f0003	-
+608	winlogon.exe	0x821e81e0	0x4b8	Event	0x1f0003	-
+608	winlogon.exe	0x81e1a1e0	0x4bc	Event	0x1f0003	-
+608	winlogon.exe	0x8229d1e0	0x4c0	Event	0x1f0003	-
+608	winlogon.exe	0x822ec1e0	0x4c4	Event	0x1f0003	-
+608	winlogon.exe	0x8229e1e0	0x4c8	Event	0x1f0003	-
+608	winlogon.exe	0x81e221e0	0x4cc	Event	0x1f0003	-
+608	winlogon.exe	0x8213ce30	0x4d0	Event	0x1f0003	-
+608	winlogon.exe	0x81e791e0	0x4d4	Event	0x1f0003	-
+608	winlogon.exe	0x821f11e0	0x4d8	Event	0x1f0003	-
+608	winlogon.exe	0x81e741e0	0x4dc	Event	0x1f0003	-
+608	winlogon.exe	0x81e261e0	0x4e0	Event	0x1f0003	-
+608	winlogon.exe	0x822f41e0	0x4e4	Event	0x1f0003	-
+608	winlogon.exe	0x8229a1e0	0x4e8	Event	0x1f0003	-
+608	winlogon.exe	0x821941e0	0x4ec	Event	0x1f0003	-
+608	winlogon.exe	0x821f21e0	0x4f0	Event	0x1f0003	-
+608	winlogon.exe	0x821457f8	0x4f4	Event	0x1f0003	-
+608	winlogon.exe	0x8224a1e0	0x4f8	Event	0x1f0003	-
+608	winlogon.exe	0x8223c1e8	0x4fc	Event	0x1f0003	-
+608	winlogon.exe	0x8224f408	0x500	Event	0x1f0003	-
+608	winlogon.exe	0x8224f3d8	0x504	Event	0x1f0003	-
+608	winlogon.exe	0x82206d58	0x508	Event	0x1f0003	-
+608	winlogon.exe	0x82206d28	0x50c	Event	0x1f0003	-
+608	winlogon.exe	0x821ffd10	0x510	Event	0x1f0003	-
+608	winlogon.exe	0x821ffce0	0x514	Event	0x1f0003	-
+608	winlogon.exe	0x8223a1f8	0x518	Event	0x1f0003	-
+608	winlogon.exe	0x8223a1c8	0x51c	Event	0x1f0003	-
+608	winlogon.exe	0x82222098	0x520	Event	0x1f0003	-
+608	winlogon.exe	0x82222068	0x524	Event	0x1f0003	-
+608	winlogon.exe	0x81e35ba0	0x528	Event	0x1f0003	-
+608	winlogon.exe	0x81e35b70	0x52c	Event	0x1f0003	-
+608	winlogon.exe	0x82206220	0x530	Event	0x1f0003	-
+608	winlogon.exe	0x822061f0	0x534	Event	0x1f0003	-
+608	winlogon.exe	0x81ea69f0	0x538	Event	0x1f0003	-
+608	winlogon.exe	0x81ea69c0	0x53c	Event	0x1f0003	-
+608	winlogon.exe	0x82269a58	0x540	Event	0x1f0003	-
+608	winlogon.exe	0x82269a28	0x544	Event	0x1f0003	-
+608	winlogon.exe	0x81ec39d0	0x548	Event	0x1f0003	-
+608	winlogon.exe	0x81ec39a0	0x54c	Event	0x1f0003	-
+608	winlogon.exe	0x821b38c0	0x550	Event	0x1f0003	-
+608	winlogon.exe	0x821b3890	0x554	Event	0x1f0003	-
+608	winlogon.exe	0x81e71e58	0x558	Event	0x1f0003	-
+608	winlogon.exe	0x81e71e28	0x55c	Event	0x1f0003	-
+608	winlogon.exe	0x822a9738	0x560	Event	0x1f0003	-
+608	winlogon.exe	0x822a9708	0x564	Event	0x1f0003	-
+608	winlogon.exe	0x8221c4f0	0x568	Event	0x1f0003	-
+608	winlogon.exe	0x8221c4c0	0x56c	Event	0x1f0003	-
+608	winlogon.exe	0x8213a340	0x570	Event	0x1f0003	-
+608	winlogon.exe	0x8213a310	0x574	Event	0x1f0003	-
+608	winlogon.exe	0x8205c200	0x578	Event	0x1f0003	-
+608	winlogon.exe	0x8205c1d0	0x57c	Event	0x1f0003	-
+608	winlogon.exe	0x821453f8	0x580	Event	0x1f0003	-
+608	winlogon.exe	0x821453c8	0x584	Event	0x1f0003	-
+608	winlogon.exe	0x822fe300	0x588	Event	0x1f0003	-
+608	winlogon.exe	0x822fe2d0	0x58c	Event	0x1f0003	-
+608	winlogon.exe	0x82146e58	0x590	Event	0x1f0003	-
+608	winlogon.exe	0x82146e28	0x594	Event	0x1f0003	-
+608	winlogon.exe	0x82233a80	0x598	Event	0x1f0003	-
+608	winlogon.exe	0x82233a50	0x59c	Event	0x1f0003	-
+608	winlogon.exe	0x821fde58	0x5a0	Event	0x1f0003	-
+608	winlogon.exe	0x821fde28	0x5a4	Event	0x1f0003	-
+608	winlogon.exe	0x81e21200	0x5a8	Event	0x1f0003	-
+608	winlogon.exe	0x81e211d0	0x5ac	Event	0x1f0003	-
+608	winlogon.exe	0x822a0208	0x5b0	Event	0x1f0003	-
+608	winlogon.exe	0x822a01d8	0x5b4	Event	0x1f0003	-
+608	winlogon.exe	0x81eac208	0x5b8	Event	0x1f0003	-
+608	winlogon.exe	0x81eac1d8	0x5bc	Event	0x1f0003	-
+608	winlogon.exe	0x8212b208	0x5c0	Event	0x1f0003	-
+608	winlogon.exe	0x8212b1d8	0x5c4	Event	0x1f0003	-
+608	winlogon.exe	0x82245208	0x5c8	Event	0x1f0003	-
+608	winlogon.exe	0x822451d8	0x5cc	Event	0x1f0003	-
+608	winlogon.exe	0x822431e0	0x5d0	Event	0x1f0003	-
+608	winlogon.exe	0x822431b0	0x5d4	Event	0x1f0003	-
+608	winlogon.exe	0x81e349c0	0x5d8	Thread	0x1f03ff	Tid 876 Pid 608
+608	winlogon.exe	0x821b5838	0x5dc	File	0x12019f	\Device\NamedPipe\SfcApi
+608	winlogon.exe	0x81eae1c8	0x5e0	File	0x12019f	\Device\NamedPipe\SfcApi
+608	winlogon.exe	0x821aada8	0x5e4	Thread	0x1f03ff	Tid 880 Pid 608
+608	winlogon.exe	0x821aab30	0x5e8	Thread	0x1f03ff	Tid 884 Pid 608
+608	winlogon.exe	0x821b5450	0x5ec	Event	0x1f0003	-
+608	winlogon.exe	0xe185d1a8	0x5f0	Port	0x1f0001	-
+608	winlogon.exe	0xe1860bb0	0x5f8	Key	0x20f003f	USER
+608	winlogon.exe	0x8205d568	0x5fc	Event	0x21f0003	-
+608	winlogon.exe	0xe1a102c8	0x604	Port	0x1f0001	-
+608	winlogon.exe	0x8213d0e0	0x608	Semaphore	0x1f0003	shell.{A48F1A32-A340-11D1-BC6B-00A0C90312E1}
+608	winlogon.exe	0xe185f8d8	0x60c	Port	0x1f0001	-
+608	winlogon.exe	0x8206aa08	0x610	Event	0x1f0003	-
+608	winlogon.exe	0x822ec438	0x614	Event	0x1f0003	-
+608	winlogon.exe	0x81e23220	0x618	Event	0x21f0003	-
+608	winlogon.exe	0xe16cd610	0x61c	Port	0x1f0001	-
+608	winlogon.exe	0x823199f0	0x620	Event	0x100003	-
+608	winlogon.exe	0x8206aa48	0x624	Semaphore	0x1f0003	shell.{7CB834F0-527B-11D2-9D1F-0000F805CA57}
+608	winlogon.exe	0xe17fd518	0x628	Port	0x1f0001	-
+608	winlogon.exe	0xe17d3938	0x62c	Section	0x4	-
+608	winlogon.exe	0x81de20d0	0x630	Event	0x1f0003	ThemesStartEvent
+608	winlogon.exe	0x8211f020	0x634	Mutant	0x1f0001	-
+608	winlogon.exe	0x820f63b0	0x638	Event	0x100003	-
+608	winlogon.exe	0x822f8e90	0x63c	Mutant	0x1f0001	-
+608	winlogon.exe	0xe1bac818	0x640	Section	0x4	mmGlobalPnpInfo
+608	winlogon.exe	0x81ddfb40	0x644	Event	0x1f0003	-
+608	winlogon.exe	0xe1c53428	0x650	Port	0x1f0001	-
+608	winlogon.exe	0x82319718	0x654	Event	0x1f0003	-
+608	winlogon.exe	0xe1915d68	0x658	Key	0xf003f	USER\S-1-5-21-789336058-261478967-1417001333-1003
+608	winlogon.exe	0x82066580	0x65c	Thread	0x1f03ff	Tid 1244 Pid 608
+608	winlogon.exe	0x823196a8	0x660	Semaphore	0x100003	-
+608	winlogon.exe	0xe177d930	0x664	Key	0x20019	MACHINE\SOFTWARE\MICROSOFT\WINDOWS NT\CURRENTVERSION\DRIVERS32
+608	winlogon.exe	0x821274f0	0x668	Event	0x1f0003	DINPUTWINMM
+608	winlogon.exe	0x8224df68	0x66c	Timer	0x1f0003	userenv: refresh timer for 608:1796
+608	winlogon.exe	0x8227d1f0	0x670	Mutant	0x1f0001	-
+608	winlogon.exe	0xe1545ca8	0x674	Key	0x20019	MACHINE\SYSTEM\CONTROLSET001\CONTROL\NETWORKPROVIDER\HWORDER
+608	winlogon.exe	0x8221fbc8	0x678	Semaphore	0x100003	-
+608	winlogon.exe	0x8221fb90	0x67c	Semaphore	0x100003	-
+608	winlogon.exe	0x8221fb00	0x680	Mutant	0x1f0001	WPA_RT_MUTEX
+608	winlogon.exe	0x8221fb50	0x684	Mutant	0x1f0001	WPA_PR_MUTEX
+608	winlogon.exe	0x8221fab0	0x688	Mutant	0x1f0001	WPA_LT_MUTEX
+608	winlogon.exe	0x8221fa60	0x68c	Mutant	0x1f0001	WPA_HWID_MUTEX
+608	winlogon.exe	0x8221fa10	0x690	Mutant	0x1f0001	WPA_LICSTORE_MUTEX
+608	winlogon.exe	0x82301490	0x694	Thread	0x1f03ff	Tid 1252 Pid 608
+608	winlogon.exe	0x820639d0	0x698	File	0x12019f	\Device\NamedPipe\winlogonrpc
+608	winlogon.exe	0xe18efd48	0x69c	Token	0xf01ff	-
+608	winlogon.exe	0x8221f860	0x6a0	Event	0x100003	-
+608	winlogon.exe	0x8221f830	0x6a4	Event	0x1f0003	jjCSCSharedFillEvent_UM_KM
+608	winlogon.exe	0xe198c3f8	0x6a8	Token	0xc	-
+608	winlogon.exe	0x8221f7b0	0x6ac	Event	0x1f0003	jjCSCSessEvent_UM_KM_0
+608	winlogon.exe	0x8221f770	0x6b0	Event	0x1f0003	WkssvcToAgentStartEvent
+608	winlogon.exe	0x8221f730	0x6b4	Event	0x1f0003	WkssvcToAgentStopEvent
+608	winlogon.exe	0x8221f6f0	0x6b8	Event	0x1f0003	AgentToWkssvcEvent
+608	winlogon.exe	0x8221f6b0	0x6bc	Event	0x1f0003	AgentExistsEvent
+608	winlogon.exe	0x8221f670	0x6c0	Event	0x1f0003	-
+608	winlogon.exe	0x8221f3f8	0x6c4	Thread	0x1f03ff	Tid 1180 Pid 608
+608	winlogon.exe	0x8224f878	0x6cc	File	0x12019f	\Device\WMIDataDevice
+608	winlogon.exe	0x8221f358	0x6d0	Event	0x1f0003	-
+608	winlogon.exe	0x82242600	0x6d4	WmiGuid	0xa84	-
+608	winlogon.exe	0x8205cd00	0x6d8	File	0x12019f	\Device\WMIDataDevice
+608	winlogon.exe	0x8205ccc8	0x6dc	Event	0x1f0003	-
+608	winlogon.exe	0x82298700	0x6e0	Process	0x1f0fff	winlogon.exe Pid 608
+608	winlogon.exe	0x8205cc98	0x6e4	Event	0x1f0003	-
+608	winlogon.exe	0x8221f2e8	0x6e8	Event	0x1f0003	-
+608	winlogon.exe	0xe18efd48	0x6ec	Token	0xf01ff	-
+608	winlogon.exe	0x821e8f38	0x6f0	Event	0x1f0003	winlogon:  User GPO Event 21234
+608	winlogon.exe	0x821dca38	0x6f4	Event	0x1f0003	-
+608	winlogon.exe	0x8227d890	0x6f8	File	0x12019f	\Device\NamedPipe\winlogonrpc
+608	winlogon.exe	0x8219fce0	0x6fc	Event	0x1f0003	-
+608	winlogon.exe	0x822443c8	0x700	Thread	0x1f03ff	Tid 644 Pid 608
+608	winlogon.exe	0x8205fa40	0x70c	Event	0x1f0003	-
+608	winlogon.exe	0x822f8168	0x710	Desktop	0xf01ff	Default
+608	winlogon.exe	0xe18efd48	0x714	Token	0xf01ff	-
+608	winlogon.exe	0xe1a4feb0	0x718	Key	0xf003f	USER\.DEFAULT\SOFTWARE\MICROSOFT\WINDOWS\SHELLNOROAM
+608	winlogon.exe	0xe1a13eb0	0x71c	Key	0xf003f	USER\.DEFAULT\SOFTWARE\MICROSOFT\WINDOWS\SHELLNOROAM\MUICACHE
+608	winlogon.exe	0x821de3d8	0x720	Timer	0x1f0003	userenv: refresh timer for 608:1800
+608	winlogon.exe	0xe1af1290	0x724	Section	0xf0007	WDMAUD_Callbacks
+608	winlogon.exe	0x820014f8	0x728	File	0x100020	\Device\HarddiskVolume1\WINDOWS\WinSxS\x86_Microsoft.Windows.Common-Controls_6595b64144ccf1df_6.0.2600.5512_x-ww_35d4ce83
+608	winlogon.exe	0x82066190	0x730	Mutant	0x1f0001	-
+608	winlogon.exe	0x82293eb8	0x734	Event	0x1f0003	-
+608	winlogon.exe	0x821cf7f0	0x738	Thread	0x1f03ff	Tid 1356 Pid 608
+608	winlogon.exe	0x8230e6f8	0x73c	Event	0x1f0003	-
+608	winlogon.exe	0x821e87e0	0x740	Event	0x1f0003	-
+608	winlogon.exe	0x820cd5f0	0x744	Event	0x1f0003	-
+608	winlogon.exe	0x82335650	0x748	Thread	0x1f03ff	Tid 1344 Pid 608
+608	winlogon.exe	0xe19abd48	0x750	Token	0xc	-
+608	winlogon.exe	0x81e472f8	0x754	Event	0x1f0003	winlogon:  machine GPO Event 21234
+608	winlogon.exe	0x82188518	0x758	Event	0x1f0003	CscCacheInitCompleteEvent
+608	winlogon.exe	0xe17c9940	0x75c	Token	0xc	-
+608	winlogon.exe	0x821481d8	0x76c	Event	0x100000	userenv: Machine Group Policy has been applied
+608	winlogon.exe	0x821a7c18	0x770	Thread	0x1f03ff	Tid 1792 Pid 608
+608	winlogon.exe	0x822efec0	0x774	Event	0x1f0003	WlballoonLogoffNotificationEventName
+608	winlogon.exe	0x822efec0	0x778	Event	0x100000	WlballoonLogoffNotificationEventName
+608	winlogon.exe	0x82241590	0x77c	Event	0x1f0003	000000000000d473_WlballoonKerberosNotificationEventName
+608	winlogon.exe	0x821e0620	0x784	File	0x120116	\Device\Tcp
+608	winlogon.exe	0x8231d600	0x788	File	0x1200a0	\Device\Tcp
+608	winlogon.exe	0x821e0558	0x78c	File	0x1200a0	\Device\Ip
+608	winlogon.exe	0x821e04c0	0x790	File	0x100003	\Device\Ip
+608	winlogon.exe	0x821e0428	0x794	File	0x1200a0	\Device\Ip
+608	winlogon.exe	0x821e03b8	0x798	Semaphore	0x100003	-
+608	winlogon.exe	0x8231d690	0x79c	Semaphore	0x100003	-
+608	winlogon.exe	0xe1770870	0x7a0	Key	0x20019	MACHINE\SYSTEM\CONTROLSET001\SERVICES\TCPIP\LINKAGE
+608	winlogon.exe	0xe1ba8458	0x7a4	Key	0x20019	MACHINE\SYSTEM\CONTROLSET001\SERVICES\TCPIP\PARAMETERS
+608	winlogon.exe	0xe188dcc8	0x7a8	Key	0x20019	MACHINE\SYSTEM\CONTROLSET001\SERVICES\NETBT\PARAMETERS\INTERFACES
+608	winlogon.exe	0xe18ef1d0	0x7ac	Key	0x20019	MACHINE\SYSTEM\CONTROLSET001\SERVICES\NETBT\PARAMETERS
+608	winlogon.exe	0x822fb720	0x7b0	Semaphore	0x100003	-
+608	winlogon.exe	0x822fb6e8	0x7b4	Semaphore	0x100003	-
+608	winlogon.exe	0x822fb6b0	0x7b8	Semaphore	0x100003	-
+608	winlogon.exe	0x821e0380	0x7bc	Semaphore	0x100003	-
+608	winlogon.exe	0x821f5ea0	0x7c4	Event	0x1f0003	hardwaremixercallback
+608	winlogon.exe	0x822d5da8	0x7c8	Thread	0x1f03ff	Tid 1728 Pid 608
+608	winlogon.exe	0x820012c8	0x7cc	File	0x12019f	\Device\KSENUM#00000001\{9B365890-165F-11D0-A195-0020AFD156E4}
+608	winlogon.exe	0x81e47328	0x7d0	Semaphore	0x100003	-
+608	winlogon.exe	0x822d6418	0x7d4	Semaphore	0x100003	-
+608	winlogon.exe	0x8205c2d0	0x7d8	Semaphore	0x100003	-
+608	winlogon.exe	0x8211c0a8	0x7dc	Semaphore	0x100003	-
+608	winlogon.exe	0x8205fe38	0x7e0	Semaphore	0x100003	-
+608	winlogon.exe	0x8205fe00	0x7e4	Semaphore	0x100003	-
+608	winlogon.exe	0x822f2360	0x7e8	Semaphore	0x100003	-
+608	winlogon.exe	0x822f2328	0x7ec	Semaphore	0x100003	-
+608	winlogon.exe	0x822f22f0	0x7f0	Semaphore	0x100003	-
+608	winlogon.exe	0x822fb7e0	0x7f4	Semaphore	0x100003	-
+608	winlogon.exe	0x822fb7a8	0x7f8	Semaphore	0x100003	-
+608	winlogon.exe	0x822fb770	0x7fc	Semaphore	0x100003	-
+608	winlogon.exe	0x82297980	0x804	Mutant	0x1f0001	MidiMapper_Configure
+608	winlogon.exe	0x820f4868	0x808	Mutant	0x1f0001	MidiMapper_modLongMessage_RefCnt
+608	winlogon.exe	0x82319498	0x80c	Event	0x1f0003	-
+608	winlogon.exe	0x8223fea0	0x810	Event	0x1f0003	mixercallback
+608	winlogon.exe	0x821ad148	0x814	File	0x100020	\Device\HarddiskVolume1\WINDOWS\system32
+608	winlogon.exe	0xe1b228f8	0x818	Port	0x1f0001	-
+608	winlogon.exe	0x82319748	0x81c	Event	0x1f0003	-
+608	winlogon.exe	0x81e1c198	0x824	Event	0x1f0003	-
+608	winlogon.exe	0x822f3988	0x828	Event	0x21f0003	-
+608	winlogon.exe	0x82066c18	0x82c	Event	0x1f0003	userenv: machine policy refresh event
+608	winlogon.exe	0x81e1c168	0x830	Event	0x1f0003	userenv: machine policy force refresh event
+608	winlogon.exe	0x821481d8	0x834	Event	0x1f0003	userenv: Machine Group Policy has been applied
+608	winlogon.exe	0x82215ff0	0x838	Event	0x1f0003	userenv: Machine Group Policy ForcedRefresh Needs Foreground Processing
+608	winlogon.exe	0x82066a80	0x83c	Event	0x1f0003	userenv: Machine Group Policy Processing is done
+608	winlogon.exe	0x82322658	0x840	Thread	0x1f03ff	Tid 1796 Pid 608
+608	winlogon.exe	0x822fb3f8	0x844	Event	0x1f0003	-
+608	winlogon.exe	0x8227d550	0x848	Event	0x1f0003	userenv: user policy refresh event
+608	winlogon.exe	0x81e82320	0x84c	Event	0x1f0003	userenv: user policy force refresh event
+608	winlogon.exe	0x823a71a8	0x850	Event	0x100000	userenv: User Group Policy has been applied
+608	winlogon.exe	0x823a71a8	0x854	Event	0x1f0003	userenv: User Group Policy has been applied
+608	winlogon.exe	0x82323430	0x858	Event	0x1f0003	userenv: User Group Policy ForcedRefresh Needs Foreground Processing
+608	winlogon.exe	0x822355e0	0x85c	Event	0x1f0003	userenv: User Group Policy Processing is done
+608	winlogon.exe	0x820cea80	0x860	Thread	0x1f03ff	Tid 1800 Pid 608
+608	winlogon.exe	0xe1a4fa40	0x864	Port	0x1f0001	-
+608	winlogon.exe	0x82220560	0x8e4	Thread	0x1f03ff	Tid 1708 Pid 608
+608	winlogon.exe	0xe1af1c78	0x8f0	Port	0x1f0001	OLE2CC18A348B7841E2BF18247EA517
+608	winlogon.exe	0x82125ca0	0x8f4	Event	0x1f0003	-
+608	winlogon.exe	0x82127238	0x8f8	Thread	0x1f03ff	Tid 1996 Pid 608

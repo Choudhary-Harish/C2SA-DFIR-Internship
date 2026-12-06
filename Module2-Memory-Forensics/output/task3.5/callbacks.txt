@@ -1,0 +1,29 @@
+Volatility 3 Framework 2.28.2
+
+Type	Callback	Module	Symbol	Detail
+
+KeBugCheckCallbackListHead	0xf83fe5ef	NDIS	-	-
+KeBugCheckCallbackListHead	0x806d77cc	hal	-	-
+KeBugCheckReasonCallbackListHead	0xf814f522	VIDEOPRT	-	Videoprt
+KeBugCheckReasonCallbackListHead	0xf8b5eab8	mssmbios	-	SMBiosData
+KeBugCheckReasonCallbackListHead	0xf8b5ea70	mssmbios	-	SMBiosRegistry
+KeBugCheckReasonCallbackListHead	0xf8b5ea28	mssmbios	-	SMBiosDataACPI
+KeBugCheckReasonCallbackListHead	0xf833a1be	USBPORT	-	USBPORT
+KeBugCheckReasonCallbackListHead	0xf833a11e	USBPORT	-	USBPORT
+IoRegisterFsRegistrationChange	0x1375c085	-	-	N/A
+GenericKernelCallback	0xf41b53e8	-	-	N/A
+IoRegisterShutdownNotification	0xf8ba65be	Fs_Rec	-	\FileSystem\Fs_Rec
+IoRegisterShutdownNotification	0xf815bc6a	VIDEOPRT	-	\Driver\RDPCDD
+IoRegisterShutdownNotification	0xf8ba65be	Fs_Rec	-	\FileSystem\Fs_Rec
+IoRegisterShutdownNotification	0xf889dc74	Cdfs	-	\FileSystem\Cdfs
+IoRegisterShutdownNotification	0xf815bc6a	VIDEOPRT	-	\Driver\VgaSave
+IoRegisterShutdownNotification	0xf8ba65be	Fs_Rec	-	\FileSystem\Fs_Rec
+IoRegisterShutdownNotification	0xf815bc6a	VIDEOPRT	-	\Driver\mnmdd
+IoRegisterShutdownNotification	0xf86aa73a	MountMgr	-	\Driver\MountMgr
+IoRegisterShutdownNotification	0xf8ba65be	Fs_Rec	-	\FileSystem\Fs_Rec
+IoRegisterShutdownNotification	0xf8ba65be	Fs_Rec	-	\FileSystem\Fs_Rec
+IoRegisterShutdownNotification	0xf83f18f1	Mup	-	\FileSystem\Mup
+IoRegisterShutdownNotification	0x805cdef4	ntoskrnl	RawShutdown	\FileSystem\RAW
+IoRegisterShutdownNotification	0xf853c2be	ftdisk	-	\Driver\Ftdisk
+IoRegisterShutdownNotification	0x805f5d66	ntoskrnl	WmipShutdown	\Driver\WMIxWDM
+IoRegisterFsRegistrationChange	0xf84d6876	sr	-	N/A

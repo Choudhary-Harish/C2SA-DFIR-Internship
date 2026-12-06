@@ -1,0 +1,296 @@
+
+========== output/task3.3/dumps/pid.1484.vad.0x1460000-0x1480fff.dmp : SECTIONS ==========
+
+output/task3.3/dumps/pid.1484.vad.0x1460000-0x1480fff.dmp:     file format pei-i386
+
+Sections:
+Idx Name          Size      VMA       LMA       File off  Algn
+  0 .text         0000a58b  00401000  00401000  00001000  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+  1 code          00001e41  0040c000  0040c000  0000c000  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+  2 .rdata        00001de8  0040e000  0040e000  0000e000  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  3 .data         00001000  00410000  00410000  00010000  2**2
+                  CONTENTS, ALLOC, LOAD, DATA
+  4 .reloc        00000f50  00420000  00420000  00011000  2**2
+                  CONTENTS, LOAD, READONLY, DATA
+
+========== output/task3.3/dumps/pid.1484.vad.0x1460000-0x1480fff.dmp : IMPORTS ==========
+	DLL Name: WS2_32.dll
+	vma:     Ordinal  Hint  Member-Name  Bound-To
+	0000e1cc  <none>  0028  WSAIoctl
+	0000e1d0      4  <none> <none>
+	0000e1d4     10  <none> <none>
+	0000e1d8    111  <none> <none>
+	0000e1dc     21  <none> <none>
+	0000e1e0     16  <none> <none>
+	0000e1e4     23  <none> <none>
+	0000e1e8    151  <none> <none>
+	0000e1ec     19  <none> <none>
+	0000e1f0    115  <none> <none>
+	0000e1f4     18  <none> <none>
+	0000e1f8      3  <none> <none>
+
+ 0000f2f8	0000f518 00000000 00000000 0000f5a0 0000e1bc
+
+	DLL Name: SHLWAPI.dll
+	vma:     Ordinal  Hint  Member-Name  Bound-To
+	0000e1bc  <none>  0137  wnsprintfA
+	0000e1c0  <none>  0138  wnsprintfW
+	0000e1c4  <none>  0024  PathCombineW
+
+ 0000f30c	0000f3d0 00000000 00000000 0000fb52 0000e074
+
+	DLL Name: KERNEL32.dll
+	vma:     Ordinal  Hint  Member-Name  Bound-To
+	0000e074  <none>  0034  CloseHandle
+	0000e078  <none>  0143  GetCurrentProcessId
+	0000e07c  <none>  01ec  GetVolumeInformationW
+	0000e080  <none>  006f  CreateThread
+	0000e084  <none>  0365  TlsGetValue
+	0000e088  <none>  0363  TlsAlloc
+	0000e08c  <none>  0223  InitializeCriticalSection
+	0000e090  <none>  0251  LeaveCriticalSection
+	0000e094  <none>  0098  EnterCriticalSection
+	0000e098  <none>  00b9  ExitProcess
+	0000e09c  <none>  0182  GetModuleHandleW
+	0000e0a0  <none>  00ba  ExitThread
+	0000e0a4  <none>  01a0  GetProcAddress
+	0000e0a8  <none>  0286  OpenProcess
+	0000e0ac  <none>  0371  UnmapViewOfFile
+	0000e0b0  <none>  0269  MapViewOfFileEx
+	0000e0b4  <none>  0056  CreateFileW
+	0000e0b8  <none>  0164  GetFileSizeEx
+	0000e0bc  <none>  0055  CreateFileMappingW
+	0000e0c0  <none>  0163  GetFileSize
+	0000e0c4  <none>  031b  SetFilePointer
+	0000e0c8  <none>  0270  MoveFileExW
+	0000e0cc  <none>  03a4  WriteFile
+	0000e0d0  <none>  0171  GetLastError
+	0000e0d4  <none>  0159  GetEnvironmentVariableW
+	0000e0d8  <none>  003c  ConnectNamedPipe
+	0000e0dc  <none>  02c2  ReleaseMutex
+	0000e0e0  <none>  02b5  ReadFile
+	0000e0e4  <none>  008c  DisconnectNamedPipe
+	0000e0e8  <none>  00ee  FlushFileBuffers
+	0000e0ec  <none>  00d5  FindFirstFileW
+	0000e0f0  <none>  0069  CreateProcessW
+	0000e0f4  <none>  00ce  FindClose
+	0000e0f8  <none>  00dd  FindNextFileW
+	0000e0fc  <none>  0050  CreateEventW
+	0000e100  <none>  00f8  FreeLibrary
+	0000e104  <none>  0255  LoadLibraryW
+	0000e108  <none>  025c  LocalFree
+	0000e10c  <none>  0316  SetEvent
+	0000e110  <none>  038e  WaitForMultipleObjects
+	0000e114  <none>  01d4  GetTempFileNameW
+	0000e118  <none>  004e  CreateDirectoryW
+	0000e11c  <none>  0046  CopyFileW
+	0000e120  <none>  01d6  GetTempPathW
+	0000e124  <none>  02c5  RemoveDirectoryW
+	0000e128  <none>  031a  SetFileAttributesW
+	0000e12c  <none>  0366  TlsSetValue
+	0000e130  <none>  0384  VirtualFreeEx
+	0000e134  <none>  0382  VirtualAllocEx
+	0000e138  <none>  03ad  WriteProcessMemory
+	0000e13c  <none>  021a  HeapReAlloc
+	0000e140  <none>  0210  HeapAlloc
+	0000e144  <none>  0216  HeapFree
+	0000e148  <none>  01a3  GetProcessHeap
+	0000e14c  <none>  00c3  FileTimeToDosDateTime
+	0000e150  <none>  00c4  FileTimeToLocalFileTime
+	0000e154  <none>  0162  GetFileInformationByHandle
+	0000e158  <none>  022c  InterlockedIncrement
+	0000e15c  <none>  006a  CreateRemoteThread
+--
+	DLL Name: ADVAPI32.dll
+	vma:     Ordinal  Hint  Member-Name  Bound-To
+	0000e000  <none>  0089  CryptDecrypt
+	0000e004  <none>  023e  SetSecurityDescriptorSacl
+	0000e008  <none>  010e  GetSecurityDescriptorSacl
+	0000e00c  <none>  0056  ConvertStringSecurityDescriptorToSecurityDescriptorW
+	0000e010  <none>  023a  SetSecurityDescriptorDacl
+	0000e014  <none>  0134  InitializeSecurityDescriptor
+	0000e018  <none>  0205  RegSetValueExW
+	0000e01c  <none>  01cb  RegCloseKey
+	0000e020  <none>  01e9  RegNotifyChangeKeyValue
+	0000e024  <none>  01ed  RegOpenKeyExW
+	0000e028  <none>  01f8  RegQueryValueExW
+	0000e02c  <none>  01d2  RegCreateKeyExW
+	0000e030  <none>  011a  GetTokenInformation
+	0000e034  <none>  01ac  OpenProcessToken
+	0000e038  <none>  00d9  EqualSid
+	0000e03c  <none>  009d  CryptHashData
+	0000e040  <none>  0095  CryptGenKey
+	0000e044  <none>  0088  CryptCreateHash
+	0000e048  <none>  008f  CryptEncrypt
+	0000e04c  <none>  00a0  CryptReleaseContext
+	0000e050  <none>  008d  CryptDuplicateHash
+	0000e054  <none>  00ab  CryptVerifySignatureW
+	0000e058  <none>  0086  CryptAcquireContextW
+	0000e05c  <none>  0094  CryptExportKey
+	0000e060  <none>  0099  CryptGetHashParam
+	0000e064  <none>  00f7  GetLengthSid
+	0000e068  <none>  008b  CryptDestroyHash
+	0000e06c  <none>  008c  CryptDestroyKey
+
+ 0000f334	0000f510 00000000 00000000 0000fddc 0000e1b4
+
+	DLL Name: SHELL32.dll
+	vma:     Ordinal  Hint  Member-Name  Bound-To
+	0000e1b4  <none>  00b2  SHGetFolderPathW
+
+ 0000f348	00000000 00000000 00000000 00000000 00000000
+
+
+PE File Base Relocations (interpreted .reloc section contents)
+
+
+========== output/task3.3/dumps/pid.1640.vad.0x3d0000-0x3f0fff.dmp : SECTIONS ==========
+
+output/task3.3/dumps/pid.1640.vad.0x3d0000-0x3f0fff.dmp:     file format pei-i386
+
+Sections:
+Idx Name          Size      VMA       LMA       File off  Algn
+  0 .text         0000a58b  00401000  00401000  00001000  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+  1 code          00001e41  0040c000  0040c000  0000c000  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+  2 .rdata        00001de8  0040e000  0040e000  0000e000  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  3 .data         00001000  00410000  00410000  00010000  2**2
+                  CONTENTS, ALLOC, LOAD, DATA
+  4 .reloc        00000f50  00420000  00420000  00011000  2**2
+                  CONTENTS, LOAD, READONLY, DATA
+
+========== output/task3.3/dumps/pid.1640.vad.0x3d0000-0x3f0fff.dmp : IMPORTS ==========
+	DLL Name: WS2_32.dll
+	vma:     Ordinal  Hint  Member-Name  Bound-To
+	0000e1cc  <none>  0028  WSAIoctl
+	0000e1d0      4  <none> <none>
+	0000e1d4     10  <none> <none>
+	0000e1d8    111  <none> <none>
+	0000e1dc     21  <none> <none>
+	0000e1e0     16  <none> <none>
+	0000e1e4     23  <none> <none>
+	0000e1e8    151  <none> <none>
+	0000e1ec     19  <none> <none>
+	0000e1f0    115  <none> <none>
+	0000e1f4     18  <none> <none>
+	0000e1f8      3  <none> <none>
+
+ 0000f2f8	0000f518 00000000 00000000 0000f5a0 0000e1bc
+
+	DLL Name: SHLWAPI.dll
+	vma:     Ordinal  Hint  Member-Name  Bound-To
+	0000e1bc  <none>  0137  wnsprintfA
+	0000e1c0  <none>  0138  wnsprintfW
+	0000e1c4  <none>  0024  PathCombineW
+
+ 0000f30c	0000f3d0 00000000 00000000 0000fb52 0000e074
+
+	DLL Name: KERNEL32.dll
+	vma:     Ordinal  Hint  Member-Name  Bound-To
+	0000e074  <none>  0034  CloseHandle
+	0000e078  <none>  0143  GetCurrentProcessId
+	0000e07c  <none>  01ec  GetVolumeInformationW
+	0000e080  <none>  006f  CreateThread
+	0000e084  <none>  0365  TlsGetValue
+	0000e088  <none>  0363  TlsAlloc
+	0000e08c  <none>  0223  InitializeCriticalSection
+	0000e090  <none>  0251  LeaveCriticalSection
+	0000e094  <none>  0098  EnterCriticalSection
+	0000e098  <none>  00b9  ExitProcess
+	0000e09c  <none>  0182  GetModuleHandleW
+	0000e0a0  <none>  00ba  ExitThread
+	0000e0a4  <none>  01a0  GetProcAddress
+	0000e0a8  <none>  0286  OpenProcess
+	0000e0ac  <none>  0371  UnmapViewOfFile
+	0000e0b0  <none>  0269  MapViewOfFileEx
+	0000e0b4  <none>  0056  CreateFileW
+	0000e0b8  <none>  0164  GetFileSizeEx
+	0000e0bc  <none>  0055  CreateFileMappingW
+	0000e0c0  <none>  0163  GetFileSize
+	0000e0c4  <none>  031b  SetFilePointer
+	0000e0c8  <none>  0270  MoveFileExW
+	0000e0cc  <none>  03a4  WriteFile
+	0000e0d0  <none>  0171  GetLastError
+	0000e0d4  <none>  0159  GetEnvironmentVariableW
+	0000e0d8  <none>  003c  ConnectNamedPipe
+	0000e0dc  <none>  02c2  ReleaseMutex
+	0000e0e0  <none>  02b5  ReadFile
+	0000e0e4  <none>  008c  DisconnectNamedPipe
+	0000e0e8  <none>  00ee  FlushFileBuffers
+	0000e0ec  <none>  00d5  FindFirstFileW
+	0000e0f0  <none>  0069  CreateProcessW
+	0000e0f4  <none>  00ce  FindClose
+	0000e0f8  <none>  00dd  FindNextFileW
+	0000e0fc  <none>  0050  CreateEventW
+	0000e100  <none>  00f8  FreeLibrary
+	0000e104  <none>  0255  LoadLibraryW
+	0000e108  <none>  025c  LocalFree
+	0000e10c  <none>  0316  SetEvent
+	0000e110  <none>  038e  WaitForMultipleObjects
+	0000e114  <none>  01d4  GetTempFileNameW
+	0000e118  <none>  004e  CreateDirectoryW
+	0000e11c  <none>  0046  CopyFileW
+	0000e120  <none>  01d6  GetTempPathW
+	0000e124  <none>  02c5  RemoveDirectoryW
+	0000e128  <none>  031a  SetFileAttributesW
+	0000e12c  <none>  0366  TlsSetValue
+	0000e130  <none>  0384  VirtualFreeEx
+	0000e134  <none>  0382  VirtualAllocEx
+	0000e138  <none>  03ad  WriteProcessMemory
+	0000e13c  <none>  021a  HeapReAlloc
+	0000e140  <none>  0210  HeapAlloc
+	0000e144  <none>  0216  HeapFree
+	0000e148  <none>  01a3  GetProcessHeap
+	0000e14c  <none>  00c3  FileTimeToDosDateTime
+	0000e150  <none>  00c4  FileTimeToLocalFileTime
+	0000e154  <none>  0162  GetFileInformationByHandle
+	0000e158  <none>  022c  InterlockedIncrement
+	0000e15c  <none>  006a  CreateRemoteThread
+--
+	DLL Name: ADVAPI32.dll
+	vma:     Ordinal  Hint  Member-Name  Bound-To
+	0000e000  <none>  0089  CryptDecrypt
+	0000e004  <none>  023e  SetSecurityDescriptorSacl
+	0000e008  <none>  010e  GetSecurityDescriptorSacl
+	0000e00c  <none>  0056  ConvertStringSecurityDescriptorToSecurityDescriptorW
+	0000e010  <none>  023a  SetSecurityDescriptorDacl
+	0000e014  <none>  0134  InitializeSecurityDescriptor
+	0000e018  <none>  0205  RegSetValueExW
+	0000e01c  <none>  01cb  RegCloseKey
+	0000e020  <none>  01e9  RegNotifyChangeKeyValue
+	0000e024  <none>  01ed  RegOpenKeyExW
+	0000e028  <none>  01f8  RegQueryValueExW
+	0000e02c  <none>  01d2  RegCreateKeyExW
+	0000e030  <none>  011a  GetTokenInformation
+	0000e034  <none>  01ac  OpenProcessToken
+	0000e038  <none>  00d9  EqualSid
+	0000e03c  <none>  009d  CryptHashData
+	0000e040  <none>  0095  CryptGenKey
+	0000e044  <none>  0088  CryptCreateHash
+	0000e048  <none>  008f  CryptEncrypt
+	0000e04c  <none>  00a0  CryptReleaseContext
+	0000e050  <none>  008d  CryptDuplicateHash
+	0000e054  <none>  00ab  CryptVerifySignatureW
+	0000e058  <none>  0086  CryptAcquireContextW
+	0000e05c  <none>  0094  CryptExportKey
+	0000e060  <none>  0099  CryptGetHashParam
+	0000e064  <none>  00f7  GetLengthSid
+	0000e068  <none>  008b  CryptDestroyHash
+	0000e06c  <none>  008c  CryptDestroyKey
+
+ 0000f334	0000f510 00000000 00000000 0000fddc 0000e1b4
+
+	DLL Name: SHELL32.dll
+	vma:     Ordinal  Hint  Member-Name  Bound-To
+	0000e1b4  <none>  00b2  SHGetFolderPathW
+
+ 0000f348	00000000 00000000 00000000 00000000 00000000
+
+
+PE File Base Relocations (interpreted .reloc section contents)
+

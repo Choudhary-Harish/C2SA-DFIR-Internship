@@ -1,0 +1,28 @@
+TASK 3.2 - PROCESS TREE ANALYSIS
+
+Memory Sample: Cridex
+Operating System: Windows XP SP3
+Architecture: 32-bit
+Volatility: 2.28.2
+
+1. windows.info
+Successfully identified Windows XP SP3, build 2600.
+
+2. windows.pstree
+Process hierarchy successfully enumerated.
+Explorer.exe PID 1484 has PPID 1464.
+PID 1464 was not visible in the displayed process tree.
+This parent relationship requires further investigation.
+
+3. windows.psscan
+17 process records identified.
+No additional process was observed compared with pstree.
+
+4. windows.cmdline
+Process command lines successfully enumerated.
+No obvious cmd.exe or PowerShell execution was observed.
+
+PRELIMINARY CONCLUSION:
+The process enumeration completed successfully.
+The unexplained parent PID 1464 remains an investigation lead.
+No malware attribution is made from these results alone.

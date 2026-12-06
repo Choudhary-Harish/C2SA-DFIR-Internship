@@ -10,3 +10,19 @@ dotnet-install.sh
 *.tmp
 *.swp
 .DS_Store
+
+# Module 2 - Memory Forensics: sensitive artifacts
+*.dmp
+*.mem
+*.vmem
+*.lime
+*.core
+
+# Python virtual environments
+volatility-env/
+.venv/
+venv/
+
+# Temporary Python files
+__pycache__/
+*.py[cod]

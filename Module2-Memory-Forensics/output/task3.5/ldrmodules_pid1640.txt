@@ -1,0 +1,23 @@
+Volatility 3 Framework 2.28.2
+
+Pid	Process	Base	InLoad	InInit	InMem	MappedPath
+
+1640	reader_sl.exe	0x400000	True	False	True	\Program Files\Adobe\Reader 9.0\Reader\reader_sl.exe
+1640	reader_sl.exe	0x3d0000	False	False	False	N/A
+1640	reader_sl.exe	0x7c800000	True	True	True	\WINDOWS\system32\kernel32.dll
+1640	reader_sl.exe	0x77dd0000	True	True	True	\WINDOWS\system32\advapi32.dll
+1640	reader_sl.exe	0x77c10000	True	True	True	\WINDOWS\system32\msvcrt.dll
+1640	reader_sl.exe	0x5d090000	True	True	True	\WINDOWS\system32\comctl32.dll
+1640	reader_sl.exe	0x5ad70000	True	True	True	\WINDOWS\system32\uxtheme.dll
+1640	reader_sl.exe	0x773d0000	True	True	True	\WINDOWS\WinSxS\x86_Microsoft.Windows.Common-Controls_6595b64144ccf1df_6.0.2600.5512_x-ww_35d4ce83\comctl32.dll
+1640	reader_sl.exe	0x71ab0000	True	True	True	\WINDOWS\system32\ws2_32.dll
+1640	reader_sl.exe	0x71aa0000	True	True	True	\WINDOWS\system32\ws2help.dll
+1640	reader_sl.exe	0x77f10000	True	True	True	\WINDOWS\system32\gdi32.dll
+1640	reader_sl.exe	0x77e70000	True	True	True	\WINDOWS\system32\rpcrt4.dll
+1640	reader_sl.exe	0x77fe0000	True	True	True	\WINDOWS\system32\secur32.dll
+1640	reader_sl.exe	0x77f60000	True	True	True	\WINDOWS\system32\shlwapi.dll
+1640	reader_sl.exe	0x7c420000	True	True	True	\WINDOWS\WinSxS\x86_Microsoft.VC80.CRT_1fc8b3b9a1e18e3b_8.0.50727.762_x-ww_6b128700\msvcp80.dll
+1640	reader_sl.exe	0x78130000	True	True	True	\WINDOWS\WinSxS\x86_Microsoft.VC80.CRT_1fc8b3b9a1e18e3b_8.0.50727.762_x-ww_6b128700\msvcr80.dll
+1640	reader_sl.exe	0x7c900000	True	True	True	\WINDOWS\system32\ntdll.dll
+1640	reader_sl.exe	0x7e410000	True	True	True	\WINDOWS\system32\user32.dll
+1640	reader_sl.exe	0x7c9c0000	True	True	True	\WINDOWS\system32\shell32.dll
